@@ -207,27 +207,28 @@ Some of the custom measures developed include:
 # 📷 Dashboard Preview
 
 ## Executive Dashboard
-> ![alt text](image-1.png)
+> <img width="1521" height="942" alt="Executive Dashboard" src="https://github.com/user-attachments/assets/6e3a4f41-6e65-4fa8-8405-b8e876776c4f" />
 
 ---
 
 ## Sales & Profit Analysis
-> ![alt text](image-2.png)
+> <img width="1595" height="895" alt="Sales   Profit Analysis" src="https://github.com/user-attachments/assets/9d39979e-81ee-407c-8a56-70377742cb25" />
 
 ---
 
 ## Product & Category Insights
->![alt text](image-3.png)
+> <img width="1571" height="907" alt="Product   Category Insights" src="https://github.com/user-attachments/assets/5013d63d-7413-487a-8dab-428e79bf02fd" />
 
 ---
 
 ## Region & Customer Insights
-> ![alt text](image-4.png)
+> <img width="1597" height="921" alt="Region   Customer Insights" src="https://github.com/user-attachments/assets/99541d94-5d89-4453-a052-548c657c75b9" />
 
 ---
 
 ## Data Model
->![alt text](image-5.png)
+> <img width="1460" height="862" alt="Data Model" src="https://github.com/user-attachments/assets/ea75c56f-8f05-47e1-bdea-a684ea53ac21" />
+
 
 ---
 
@@ -257,7 +258,6 @@ This dashboard enables decision-makers to:
 ## 🚀 Live Dashboard
 👉 **[View Interactive Power BI Dashboard]
 
-(https://app.powerbi.com/view?r=eyJrIjoiMmJjM2M1Y2YtOTBmZS00ZmQ0LWE2N2UtZmE4ZGUzZDZlYjFkIiwidCI6IjdmYTVlZDRlLWFmM2UtNDMzZi1iYjEzLTg4NzE0ODc3ZmQ3NSJ9)**
 <iframe title="Global Superstore Model" width="600" height="373.5" src="https://app.powerbi.com/view?r=eyJrIjoiMmJjM2M1Y2YtOTBmZS00ZmQ0LWE2N2UtZmE4ZGUzZDZlYjFkIiwidCI6IjdmYTVlZDRlLWFmM2UtNDMzZi1iYjEzLTg4NzE0ODc3ZmQ3NSJ9" frameborder="0" allowFullScreen="true"></iframe>
 ---
 
